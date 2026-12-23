@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Working with React Node and Svelte.
+Creating interesting things and making hunam life easier.
 
 <!--
 **vivek4674786/vivek4674786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
