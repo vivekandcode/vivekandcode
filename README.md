@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-Creating interesting things and making hunam life easier.
+Creating interesting things and making Human life easier.
 
 <!--
 **vivek4674786/vivek4674786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
